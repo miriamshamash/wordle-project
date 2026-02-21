@@ -1,0 +1,80 @@
+<!doctype html>
+<html>
+<head>
+    <title>Wordle Project</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+    <h1>Wordle</h1>
+
+    <div class="board">
+
+        <div class="row1">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+        <div class="row2">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+        <div class="row3">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+        <div class="row4">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+        <div class="row5">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+        <div class="row6">
+            <div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div><div class="tile"></div>
+        </div>
+
+    </div>
+
+    <div class="controls">
+        <label>Input guess:</label>
+        <input id="guessBox" type="text" maxlength="5">
+        <button id="checkBtn">Check guess</button>
+    </div>
+
+    <!-- hidden until game over -->
+    <button id="playAgainBtn" style="display:none;">Play again</button>
+
+    <!-- keyboard -->
+    <div class="keyboard">
+
+        <div class="key-row">
+            <button class="key" type="button">Q</button><button class="key" type="button">W</button><button class="key" type="button">E</button>
+            <button class="key" type="button">R</button><button class="key" type="button">T</button><button class="key" type="button">Y</button>
+            <button class="key" type="button">U</button><button class="key" type="button">I</button><button class="key" type="button">O</button>
+            <button class="key" type="button">P</button>
+        </div>
+
+        <div class="key-row">
+            <button class="key" type="button">A</button><button class="key" type="button">S</button><button class="key" type="button">D</button>
+            <button class="key" type="button">F</button><button class="key" type="button">G</button><button class="key" type="button">H</button>
+            <button class="key" type="button">J</button><button class="key" type="button">K</button><button class="key" type="button">L</button>
+        </div>
+
+        <div class="key-row">
+            <button class="key" type="button">Z</button><button class="key" type="button">X</button><button class="key" type="button">C</button>
+            <button class="key" type="button">V</button><button class="key" type="button">B</button><button class="key" type="button">N</button>
+            <button class="key" type="button">M</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
